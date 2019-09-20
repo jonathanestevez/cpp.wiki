@@ -24,3 +24,18 @@ int main(){
       printf("La suma de %d con %d es %d, a, b, a+b);
       return 0;
 }
+
+```
+
+```c++
+#include <iostream> //c++
+using namespace std;
+
+int main(){
+       std::cout << "Introducir dos números: "<< std::endl; //salto de linea \n
+       int n1, n2;
+       std:: cin>>n1>>n2;
+       std::cout<<"La suma de "<<n1<<"+"<<n2<<"es"<<n1+n2<< td::endl;
+       return 0;
+}
+```
