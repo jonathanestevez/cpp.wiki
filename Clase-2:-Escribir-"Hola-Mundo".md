@@ -1,8 +1,8 @@
 # Clase 2: Escribir "Hola Mundo"
 
 ```cpp
-#include <stdio.h>
-#include <iostream>
+#include <stdio.h> //c 
+#include <iostream> //c++
 
 int main(){
       printf("Hola Mundo"); //formatted
