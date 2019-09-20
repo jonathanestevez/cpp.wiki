@@ -1,7 +1,7 @@
 # Clase 4: Entradas y salidas de texto
 
 ```c
-#include <stdio.h>
+#include <stdio.h> //c
 
 int main(){
      int a;
