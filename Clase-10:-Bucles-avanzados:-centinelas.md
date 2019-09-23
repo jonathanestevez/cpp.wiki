@@ -26,3 +26,17 @@
 return 0;
 }
 ```
+
+```c
+#include<stdio.h>
+
+  int main(){
+      bool condicion1 = true, condicion2=true;
+     while(condicion1){
+        if(condicion2){
+            break;}
+           condicion2 = false;
+} 
+return 0;
+}
+```
