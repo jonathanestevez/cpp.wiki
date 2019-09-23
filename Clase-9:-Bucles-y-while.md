@@ -1,2 +1,15 @@
 # Bucles y while
-[https://www.youtube.com/watch?v=l62-DPOBjKU](https://www.youtube.com/watch?v=l62-DPOBjKU)
+
+```c
+#include<stdio.h>
+
+int main(){
+     int a=0;
+     while(a <= 10){
+        printf("%d \n",a);
+        a++;
+     }
+  return 0;
+}
+
+```
