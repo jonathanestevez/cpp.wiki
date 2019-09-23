@@ -26,3 +26,17 @@ int main(){
 return 0;
 }
 ```
+
+```c
+#include<stdio.h>
+/* Mejorar la memoria del Ejemplo 2 */
+
+int main(){
+     int m=0;
+    for(int i=0;  i <=10; i++){
+       m=m+i
+       prinf("m= %d \n",m);
+    } /*La variable i solo esta definida dentro del bucle for */
+return 0;
+}
+```
